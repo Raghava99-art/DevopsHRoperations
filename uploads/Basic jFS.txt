@@ -1,0 +1,197 @@
+Basic
+ -Syntax&Variables
+ -Data types
+ -Control Flow
+ -Loops
+ -Arrays
+OOPS
+ -Classes&objects
+ -Inheritance
+ -Polymorphism
+ -Abstaction
+ -Encapsulation
+Collections
+ -List,Set,Map
+ -Generics
+ -Iterators
+Exception Handling
+ -Try-Catch
+ -Throw&Throws
+ -Custom Exceptions
+File I/O
+ -Filereader/writer
+ -BufferReader/Writer
+ -Serialization
+Multithreading
+ -ThreadRunnable
+ -Syncronization
+ -Excutors
+Java 8+
+ -Lambda
+ -Stream API
+ -Functional Interface
+ -Date&Time API
+JDBC
+ -Connections
+ -Statements
+ -Transactions
+Frameworks
+ -Spring Boot
+ -Hibernate
+ -Maven/Gradle
+Web Dev
+ -Servlets&JSP
+ -Rest API
+ -Spring MVC
+
+
+SET
+ -It is used when we want to store Non_duplicate values
+ -The set interface is a part of java.util package and extends the collection Interface
+ -If you try to Insert the same element again ,The Set Ignores it Automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SET EG:-
+
+import java.util.*;
+class Setex{
+    public static void main(String[] args){
+        Set<Integer>numbers=new HashSet<>();
+        numbers.add(10);
+        numbers.add(10);
+        numbers.add(10);
+        System.out.println(numbers+" ");
+    }
+}
+
+
+HashSet:-
+
+import java.util.*;
+class Setex{
+    public static void main(String[] args){
+        HashSet<String>Cities=new HashSet<>();
+        Cities.add("DELHI");
+        Cities.add("HYDERABAD");
+        Cities.add("MUMBAI");
+        System.out.println(Cities+" ");
+    }
+}
+
+LinkedHashSet:-
+
+import java.util.*;
+class Setex{
+    public static void main(String[] args){
+        LinkedHashSet<String>Cities=new LinkedHashSet<>();
+        Cities.add("DELHI");
+        Cities.add("HYDERABAD");
+        Cities.add("MUMBAI");
+        System.out.println(Cities+" ");
+    }
+}
+
+
+TreeSet:-(Sorted order)
+
+
+import java.util.*;
+class Setex{
+    public static void main(String[] args){
+        TreeSet<String>Cities=new TreeSet<>();
+        Cities.add("DELHI");
+        Cities.add("ARUNACHAL");
+        Cities.add("HYDERABAD");
+        Cities.add("MUMBAI");
+        System.out.println(Cities+" ");
+    }
+}
+
+Set Elements:-
+ -add() - adds element
+ -remove() -Remove element
+ -Contains() -Check element Exists
+ -Size() -Returns number of elements
+ -Isempty() -Checks if set is empty
+ -Clear() -Removes all elements
+ 
+
+For_Each loop
+
+for(String s: set){
+System.out,println(s);
+}
+MAP:-
+
+MAP IS A collection of datasets.
+A dataset is a combination of key and value.
+the key and values are tightly coupled.
+Hash map will allow null values and but not allows duplicate values.
+hash table will not null and duplicate values.
+Hash table is syncronized and Hash map is not syncronized.
+hash table is thread safe and hash map is not thread safe.
+
+Map interface Methods(Sore Methods)
+BASIC OPERATIONS:
+put(k key,v value)->add/update value
+get(Object key)->remove entry
+remove(Object key)-->remove entry
+clear()->remove all entries
+size()->number of elements
+isEMPTY->Check empty or not
+
+CHECKING METHODS:
+
+1)CONTAINSKEY(OBJECT KEY)
+2)CONTAINSVALUE(OBJECT VALUE)
+
+VIEW METHODS:
+
+keyset()->returns all keys
+values()->returns all values
+entrySet()->returns key-value pairs
+
+Default values:
+
+getOrDefault(Object key, V default value)
+putIfAbsent(k key,v value)
+replace(k key,v value)
+replace(k key,v oldvalue,v new value)
+raplaceAll(B function function)
+
+Functional methods:
+
+computeIfAbsent(k key,function mappingFunction)
+comuteIfPresent(k key.BiFunction remapping
+
+Iteration:
+
+foreach(Bi consumer action)
+
+Equality & hash
+equals(object o)
+
+Additional methods:
+
+clone()-> copy of hashmap
+putAll(Map m)
+
+
+
+Iterator:-
+
+Iterator<String>it=set.iterator();
+while(it.hasNext())
